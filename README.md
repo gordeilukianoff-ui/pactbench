@@ -2,7 +2,7 @@
 
 Can four models agree on the wrong payout? In statement C0010, OCR changed **$1,437.18** to **$1,437.28**. All four extractors returned the second amount. Searching the transcript for that number would confirm the error.
 
-[Explore the cases](https://huggingface.co/spaces/gordeilukianoff-ui/PACTBench) · [Results CSV](results/leaderboard.csv) · [Results JSON](results/leaderboard.json) · [Error ledger](results/errors.csv) · [Study protocol](data/protocol.md)
+[Explore the cases](https://huggingface.co/spaces/gordeilukianoff-ui/PACTBench) · [Hugging Face data](https://huggingface.co/datasets/gordeilukianoff-ui/pactbench-600) · [PACT Verify](https://github.com/gordeilukianoff-ui/pact-verify) · [Results CSV](results/leaderboard.csv) · [Results JSON](results/leaderboard.json) · [Error ledger](results/errors.csv) · [Study protocol](data/protocol.md)
 
 This public development set freezes statement IDs 0–599 from a larger study. It contains **600 synthetic USD statements, 3,000 text inputs and 12,000 recorded model replies**. Each model saw the same transcript for a given input. None saw the source image. The four OCR variants of one statement share a noise field.
 
