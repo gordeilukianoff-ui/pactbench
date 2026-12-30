@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.jsonl
+*.db*
+.env*
+out/
+
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+.venv/
+.ruff_cache/

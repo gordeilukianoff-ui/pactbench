@@ -1,0 +1,9 @@
+# Shared OCR errors in four-model consensus
+
+Fixed before inference. This extends the exploratory analysis of [20,000 prior outputs](https://doi.org/10.5281/zenodo.25765332). No prior response is reused. The generator adapts the earlier synthetic layouts and uses a disjoint seed range. This is a new sample within the same generator family, not external validation.
+
+5,000 synthetic USD statements × 5 views × 4 models = 100,000 individual generations. Each has clean text, original OCR, OCR with headers exchanged, OCR with values exchanged and OCR with both exchanged. IDs are the sampling units. Five layouts, current column side and degradation strength are balanced. The same noise field is reused within each paired quartet. Tesseract 5.5.1, Pillow 11.3.0, numpy 2.2.6, Courier New. The models see text only.
+
+Primary endpoint: wrong / accepted for unanimous four-model agreement with literal amount support in the original OCR view. Report counts and coverage alongside risk. Compare clean text, a three-of-four quorum and individual models on identical cases. Secondary: apply the four-way swap check before voting. A vote is the entire response parsed as a two-place amount with optional dollar sign and grouping. Invalid answers abstain. Truncation is retained. No denominator excludes malformed replies. For accepted errors report whether the clean answer is absent from parsed source amounts or the prediction equals the previous payout. Report Wilson 95% intervals for the primary view, assuming independent generated statements. Do not pool dependent variants as independent trials. No accuracy claim for real financial records.
+
+Use Ollama locally at temperature zero. Freeze tags, digests, prompt and options in run.json. Process in blocks of 100 to obtain matched cases early. Store only finished responses once per model, statement and view. Retry transport failures. Raw data and code are separate from the installable library.
