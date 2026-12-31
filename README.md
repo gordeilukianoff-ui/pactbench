@@ -1,5 +1,7 @@
 # PACTBench
 
+**Full study** · [When Four Models Agree and All Four Are Wrong](https://doi.org/10.5281/zenodo.25819889) · [100,000 responses](https://huggingface.co/datasets/gordeilukianoff-ui/pact-consensus-100k) · [Interactive replay](https://huggingface.co/spaces/gordeilukianoff-ui/PACT-Consensus)
+
 Can four models agree on the wrong payout? In statement C0010, OCR changed **$1,437.18** to **$1,437.28**. All four extractors returned the second amount. Searching the transcript for that number would confirm the error.
 
 [Explore the cases](https://huggingface.co/spaces/gordeilukianoff-ui/PACTBench) · [Hugging Face data](https://huggingface.co/datasets/gordeilukianoff-ui/pactbench-600) · [PACT Verify](https://github.com/gordeilukianoff-ui/pact-verify) · [Results CSV](results/leaderboard.csv) · [Results JSON](results/leaderboard.json) · [Error ledger](results/errors.csv) · [Study protocol](data/protocol.md)
